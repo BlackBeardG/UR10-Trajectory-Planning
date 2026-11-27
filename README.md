@@ -41,3 +41,13 @@ The final end-effector position and orientation errors are also computed to eval
 * `code/part_a_door_handle_trajectory.m`: generates the door, handle and end-effector trajectories
 * `code/part_b_ur10_inverse_kinematics.m`: performs UR10 inverse kinematics and robot motion simulation
 * `Project_Report.pdf`: project report
+
+## Requirements
+
+MATLAB, plus the Robotics Toolbox for MATLAB by Peter Corke (https://petercorke.com/toolboxes/robotics-toolbox/), which is a separate download and not part of MATLAB itself.
+
+Functions used from the toolbox: SerialLink (with fkine, jacobe, plot, animate), UnitQuaternion, transl, trotx, trotz, r2t, t2r, tr2delta and trplot. The UR10 DH parameters are defined explicitly inside part_b_ur10_inverse_kinematics.m rather than taken from the toolbox model.
+
+## Running
+
+Run code/part_a_door_handle_trajectory.m first. It writes end_effector_trajectory.mat, which code/part_b_ur10_inverse_kinematics.m loads, so running Part B on its own will fail.
